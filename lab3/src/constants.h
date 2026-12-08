@@ -1,0 +1,75 @@
+#ifndef LAB1_CONSTANTS_H_
+#define LAB1_CONSTANTS_H_
+
+class Constants {
+ public:
+	const int kMinFieldSize = 10;
+	const int kMaxFieldSize = 35;
+	const int kPlayerHealth = 100;
+	const int kPlayerInitialEnergy = 50;
+	const int kPlayerMaxEnergy = 50;
+	const int kPlayerAttack = 10;
+	const int kEnemyHealth = 20;
+	const int kEnemyEnergy = 30;
+	const int kEnemyAttack = 6;
+	const int kFriendHealth = 80;
+	const int kFriendEnergy = 40;
+	const int kFriendAttack = 8;
+	const int kFactoryRobotHealth = 50;
+	const int kFactoryRobotEnergy = 30;
+	const int kFactoryRobotAttack = 6;
+	const int kInitialExperience = 0;
+	const int kExperienceForRank = 100;
+	const int kExperienceForKill = 30;
+	const int kHealValue = 10;
+	const int kHealthRankIncrease = 20;
+	const int kAttackRankIncrease = 2;
+	const int kExperienceRankIncrease = 100;
+	const int kEnergyRegenPerTurn = 5;
+	const int kFactorySize = 2;
+	const int kInitialTurn = 0;
+	const int kInitialRank = 1;
+	const int kNoPlayerIndex = -1;
+	const int kMinStat = 0;
+	const int kMinPositive = 1;
+	const int kStep = 1;
+	const int kFactoryPeriod = 9;
+	const int kFieldWidth = 15;
+	const int kFieldHeight = 15;
+	const int kPlayerStartX = 1;
+	const int kPlayerStartY = 1;
+	const int kFriendStartX = 3;
+	const int kFriendStartY = 3;
+	const int kEnemyOneX = 12;
+	const int kEnemyOneY = 12;
+	const int kEnemyTwoX = 12;
+	const int kEnemyTwoY = 3;
+	const int kWallStartX = 6;
+	const int kWallStartY = 6;
+	const int kFactoryStartX = 10;
+	const int kFactoryStartY = 10;
+	const int kAreaCost = 5;
+	const int kRangedCost = 15;
+	const int kHealCost = 15;
+	const int kTeleportCost = 10;
+	const int kAreaDamage = 5;
+	const int kRangedDamage = 15;
+	const int kAbilityHeal = 15;
+	const int kAreaRadius = 1;
+	const int kRangedRadius = 3;
+	const int kTeleportRadius = 5;
+	const int kRadiusUpgrade = 1;
+	const int kDamageUpgrade = 5;
+	const int kHealUpgrade = 5;
+	const int kTeleportDiscount = 1;
+	const int kMinTeleportCost = 1;
+	const int kBurnDamage = 5;
+	const int kBurnDuration = 3;
+	const int kShieldAmount = 15;
+	const int kOneStatusChance = 20;
+	const int kTwoStatusChance = 5;
+	const int kChanceRange = 100;
+	const int kStatusKinds = 4;
+	const int kAbilityKinds = 4;
+};
+#endif

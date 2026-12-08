@@ -1,0 +1,13 @@
+up w
+down s
+left a
+right d
+end_turn e
+area 1
+ranged 2
+heal 3
+teleport 4
+view v
+save p
+load l
+menu q
